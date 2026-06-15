@@ -8,11 +8,26 @@ venv/
 secrets.toml
 .env
 
-# Python cache
+# Local generated data
+history.json
+
+# Python
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
 
-# VS Code / OS
-.vscode/
-.DS_Store
+# IDE
 .idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+old_app.py
+old_gpt_service.py
+old_models.py
+old_parser.py
+old_scoring.py
+old_requirements.txt
